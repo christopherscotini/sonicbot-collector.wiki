@@ -9,35 +9,35 @@
 	http://localhost:8082/sbcollector/match/{matchId}
 
 + **Prediction:** É o coração do projeto, é a inteligencia que deduz quais mercados são bons para aposta.
-	- Resultado Final
-	- Hipotese Dupla
-	- Gols
+	- Fulltime Result
+	- Double Chance
+	- Goals
 
-## ANALISES DE DADOS	
+## ANÁLISES DE DADOS	
 [[https://github.com/christopherscotini/sonicbot-collector/wiki/competition_table_avg_markets.gif|alt=octocat]]
-+ ### Resultado Final
-	- #### 1 (_avg_ 47,46%)
++ ### Fulltime Result
+	- #### Home Team Win (_avg_ 47,46%)
 		- (>= 70) - VERY_LARGE
 		- (>= 60) - LARGE
 		- (>= 40) - MEDIUM
 		- (>= 20) - LOW
-	- #### 2 (_avg_ 26,23%)
+	- #### Away Team Win (_avg_ 26,23%)
 		- (>= 55) - VERY_LARGE
 		- (>= 45) - LARGE
 		- (>= 25) - MEDIUM
 		- (>= 15) - LOW
-+ ### Hipotese Dupla
-	- #### 1X (_avg_ 73,77%)
++ ### Double Chance
+	- #### Home or Draw (_avg_ 73,77%)
 		- (>= 90) - VERY_LARGE
 		- (>= 80) - LARGE
 		- (>= 70) - MEDIUM
 		- (>= 60) - LOW
-	- #### X2 (avg 52,54%)
+	- #### Draw or Away (_avg_ 52,54%)
 		- (>= 80) - VERY_LARGE
 		- (>= 70) - LARGE
 		- (>= 50) - MEDIUM
 		- (>= 20) - LOW
-+ ### Gols
++ ### Goals
 	- #### HoT Ov0.5 Scored (_avg_ 77,33%)
 		- (>= 90) - VERY_LARGE
 		- (>= 80) - LARGE

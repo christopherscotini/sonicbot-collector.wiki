@@ -20,7 +20,7 @@
 		- (>= 70) - VERY_LARGE
 		- (>= 60) - LARGE
 		- (>= 40) - MEDIUM
-		- (>= 20) - LOW
+		- (>= 30) - LOW
 	- #### Away Team Win (_avg_ 26,23%)
 		- (>= 55) - VERY_LARGE
 		- (>= 45) - LARGE
